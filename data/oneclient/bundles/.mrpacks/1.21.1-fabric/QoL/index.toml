@@ -161,7 +161,7 @@ metafile = true
 
 [[files]]
 file = "mods/itemphysicliteconfig.pw.toml"
-hash = "0c4bf20f7c069876ec4156b4211f3bcbccf835310c23afaf489a54551dc4a097"
+hash = "cebf8304ed32b795665f4431b7fbe58f852d09139de2fa939788d5df2caeb29c"
 metafile = true
 
 [[files]]
