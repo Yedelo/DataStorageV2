@@ -251,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/packed-packs.pw.toml"
-hash = "e9eae1827a83716787bd46eb113e925c7bc6c014e7031e4a5488fbd778b5664f"
+hash = "3faa784d8b9042260818a2fba6ec0649eaf50abcb7b55afaa580188571c862b9"
 metafile = true
 
 [[files]]
