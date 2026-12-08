@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "f7d2df6b14db7d45f2b5e5ca441b3feff97f125ef089314cf1adafe846ea8472"
+hash = "635e25a6a28d40759ddf8bf399ac025026ecec8c4fdc6f4265e54b317c645c43"
 metafile = true
 
 [[files]]
@@ -146,7 +146,7 @@ metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "680ac3bad1bbac3a640e2b964f31c03f8eb8ca1d58f5f0b5561a380c7b83e41e"
+hash = "d18e2983a9d5ea17538653700800dcd9f196cd147a72d3e583744da3e504afcd"
 metafile = true
 
 [[files]]

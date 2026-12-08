@@ -86,5 +86,5 @@ metafile = true
 
 [[files]]
 file = "mods/urchin-mod.pw.toml"
-hash = "a44566ca5077a3d927552dfc3329ea355bab6b4179f4d5d47d6adbe1a14c6c8e"
+hash = "18e9d7629986c483bc409cc8f18f3e2a217fa99898cf8bdeeda0c851663af3f9"
 metafile = true

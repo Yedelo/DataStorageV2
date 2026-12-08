@@ -186,7 +186,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "0b22b5e6f11613d26fc025b91d5a4dc36def439a1fe03c4e30b250e95aa9c73a"
+hash = "186d6268e2b2ab161cb18e4f14bd514e5b604f713a4dcf65c13b51629a112c0c"
 metafile = true
 
 [[files]]
