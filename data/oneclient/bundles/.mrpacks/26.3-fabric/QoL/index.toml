@@ -216,7 +216,7 @@ metafile = true
 
 [[files]]
 file = "mods/overflowparticles.pw.toml"
-hash = "63b11eb81e11a8b4196cd6bea6e35346d5909266c45d93c87321d2d3ad37f57b"
+hash = "9945a864a1011d7c7b9a9c299d2cd317f3fc35ae02610c2edef467f2373d0130"
 metafile = true
 
 [[files]]
