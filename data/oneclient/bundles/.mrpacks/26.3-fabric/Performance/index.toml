@@ -146,12 +146,12 @@ metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "78c2230d5dbd9f50d2e4abea0483910f790033e4b82c9eea0fef11adde70209a"
+hash = "7ab433cc434923bd76ae885e0957af06ad6b74cc36d974d5889d9f21d7df4768"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "9dcabbcaaee873f83335e4893a06c1ae3825fd9c2077339ec55399c8811b5fe6"
+hash = "de8ba46b6f3879c866db569f3683e671baba96763ce5ae8ce6528ca779bd6dc7"
 metafile = true
 
 [[files]]

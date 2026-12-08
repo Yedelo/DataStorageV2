@@ -6,12 +6,12 @@ hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
 
 [[files]]
 file = "mods/argentum-extras.pw.toml"
-hash = "742d77bebf53fc5accc1399075d8d48451459d9ba2ab92b967b1dce9b8b027ef"
+hash = "4b292c5fe543cc00b06fd4a97b3b88e9ca49ebee0617a89f839c564f840bfe8a"
 metafile = true
 
 [[files]]
 file = "mods/argentum.pw.toml"
-hash = "5b3beaabdaafe6ac48c864b1dfd8edc4aa71c227c333084248c27dd1ab8e1a75"
+hash = "c4237b4d234c460330795b1618352c439a2c60c38afc69a4ce0a126421e83a9f"
 metafile = true
 
 [[files]]
@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/cera.pw.toml"
-hash = "1aa2a2ed134f360ba184ac0eb25fff6e1a150ff47d25c5d877c9e36c3e04620e"
+hash = "b4125547aa46a7136bd6af1187588a1c91e5da6e173c1ba89c0b0f954258786a"
 metafile = true
 
 [[files]]
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "683e0a6949a0667a07fc0ae3b200fd586ff37d0b1a0fafaa641309c009cf2e28"
+hash = "ac84c00fae68fae649e6c6daf9d2fe9e5b2f1be96e1f914a0f1b91be04c9a3ee"
 metafile = true
 
 [[files]]

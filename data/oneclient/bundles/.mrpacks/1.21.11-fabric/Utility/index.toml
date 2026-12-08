@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "3f60bc371ea8fb37e901df5307299bec46c9b90b67a41c77b1b9689ee4e219ad"
+hash = "f25fab0880d90a63eb6dc61de7f63d0c9113d5140b0d11b391820e1e393bf689"
 metafile = true
 
 [[files]]
@@ -146,7 +146,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "eb6fdacab615387bbc73e4f69289700a55e28f403aabd4e01052859b34ca6987"
+hash = "deffe3972fabacbf08fea00ee8cb7a90ecf784aee2bd1586266df031524549cc"
 metafile = true
 
 [[files]]
