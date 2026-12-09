@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "c9b798daee8bcc649f1869ed9fe0da20050b96d85cae36e431a50d4cb5dc0fae"
+hash = "f3972e2a15b6dec828b0be9739477239e0afc39ed2ef0b148b0c1238690e4306"
 metafile = true
 
 [[files]]
@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "ea165bf15222b9c3f33d40e84d0a17ca275689a1f56efa14a40a84fb3e74dfc9"
+hash = "07346f072553210e74c5c5009bd7e7c3156124df45a13ab332c8f7ad458991d9"
 metafile = true
 
 [[files]]
@@ -141,7 +141,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "6b61e16b6514589635c56ef50c1f73fbb3758792e8c46a83ca4936f549f79ebc"
+hash = "183619e146fab4bed3eff3b0e2c19ffe62bd38c700241c75aa70139fa7df9980"
 metafile = true
 
 [[files]]
@@ -226,7 +226,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "48ddd99ab99484fc168ac3786fb4ac874f934fc3ff80cde65a552f5b5c35e62f"
+hash = "95e0f1652b752221e96cd2a74d3c2c42d635f71a16f68a657253c0347cbb1ad8"
 metafile = true
 
 [[files]]

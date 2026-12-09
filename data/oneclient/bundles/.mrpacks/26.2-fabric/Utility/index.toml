@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "0a46b19893affafef1e3b519d2dfcad537c28c464de5fce461d7f229569459ec"
+hash = "e9e8c910d2a89b9b0f84dbbd07aba2520cadab90ff74fcbfd20b91bfbe8da058"
 metafile = true
 
 [[files]]
@@ -126,12 +126,12 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "d9c4cf31d8c9c8846d41fe373dd79d1179c059f430dffaeb734ce93335a0172e"
+hash = "09f0677388f96659db6970ac65693f63d0286795062d1b76a8a90391bc18d23e"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "d4f353a84fc378cb77c1622340498f2d55cfa1621b11d67cd829b2eb92ef7785"
+hash = "cb411518bc2334ef1aa531e51d4c6ae2e536e44e89e30acc92e36b2725cd3e2c"
 metafile = true
 
 [[files]]
@@ -201,10 +201,10 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "f538f426230b38df5aa7edce8da673b7d8a2aadae4ae419e7b176524c6554bd2"
+hash = "4bf4a371640410b726476726dc602b7c6f5978dc4b973b5bdd0f31d6e98c9d54"
 metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "bfecdcc3edbf18a936eae1af5863cf285f6d43f34cc525e6043197255ba4bcfe"
+hash = "eb9213e1f197167be25a03394afcc691e3392b92205179457293513dcb73f16e"
 metafile = true
