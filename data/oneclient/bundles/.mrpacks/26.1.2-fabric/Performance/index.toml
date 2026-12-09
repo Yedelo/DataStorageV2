@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "10f0f9633c462c81099aa0ecfe3c1d8935c9c1764eed24f7e4443669ff69b2db"
+hash = "61bc502a60a87f711f6b782077dfa04664cad8bd8086b07d8407b5cc2eb5baf9"
 metafile = true
 
 [[files]]
@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/gla.pw.toml"
-hash = "60865f031209af8c22bc91b9b061673b25ea4ceedfcf00145d45b71f27c17162"
+hash = "1cd9daf81b17e1b22ff2732e0b036a3646d2bd809605b870e1d36c0062b5fe70"
 metafile = true
 
 [[files]]
@@ -91,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "0f5cdeee23a30612ca764a39371c858bfc38074341a2dc617d027687ab37994e"
+hash = "aed3481449b7cfe390c6de4d0a677fcc729addd221ec319342ec8b8dbf0d5c12"
 metafile = true
 
 [[files]]

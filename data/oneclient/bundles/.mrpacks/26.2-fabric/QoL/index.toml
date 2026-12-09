@@ -6,7 +6,7 @@ hash = "d77fc5aebb473eff8fa79370e0e90a479b3d5dc18afe5a7e327135268cba5413"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
-hash = "44cdbd94d11d9ddc28c712cdf0423c0ebda37ad8eabb4a54f74906abff7d0dba"
+hash = "849a5333fd86167ef893ca3cc70ceb4d897c0567315cf0378a1e93e4dd1a7f4c"
 metafile = true
 
 [[files]]
@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/autotext.pw.toml"
-hash = "cf68576fa2204323c8e3f966edf349e646bdec5af29a31707493c8b284bd09c7"
+hash = "99ddd762c5fdeac94fe9e561ff83e67cd3103f69dd00e5a3d5376ba56841c85c"
 metafile = true
 
 [[files]]
@@ -276,7 +276,7 @@ metafile = true
 
 [[files]]
 file = "mods/screencapper.pw.toml"
-hash = "b0c6834fafe0c19f71464b73d8c586920f1c025f42560068a4468eb33aab8202"
+hash = "15c3577f2f22ba8ace988172c71fc26099bc4b25241ac26f59cc64c4f7bb0cc1"
 metafile = true
 
 [[files]]

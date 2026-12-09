@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/legacyskyblock.pw.toml"
-hash = "a83f722ced725e36f30a5eaaa8ee3cf446638f21e42e746ce727c98da7e2b86f"
+hash = "d63961b9c16fa8b3bb421012b01cd07cb7992ddf04aab1ee939fd4af068861c3"
 metafile = true
 
 [[files]]
@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyblock-custom-scoreboard.pw.toml"
-hash = "b9d018b5a6c4e1dea7915cbf3b1b7dce4e37666a2629dc63a546717db3ace695"
+hash = "328bc4ab1646ca73b85418e2a6d1ec094d4f4edc257de06b3074077b0fda3aa2"
 metafile = true
 
 [[files]]
